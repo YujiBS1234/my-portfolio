@@ -3,18 +3,42 @@
 	<head>
 		<title>About Me</title>
 		<script src="https://cdn.tailwindcss.com"></script>
+		<style>
+			@keyframes fadeIn {
+				from { mask-position: 100% 100%; }
+				to { mask-position: 0% 0%; }
+			}
+			.fade-in {
+				mask-image: linear-gradient(135deg, black 35%, transparent 65%);
+				mask-size:300% 300%;
+				animation: fadeIn 3s ease-in-out forwards;
+			}
+			@keyframes fadeInOpposite {
+				from { mask-position: 0% 0%; }
+				to { mask-position: 100% 100%; }
+			}
+			.fade-in-opposite {
+				mask-image: linear-gradient(315deg, black 35%, transparent 65%);
+				mask-size:300% 300%;
+				animation: fadeInOpposite 3s ease-in-out forwards;
+			}
+		</style>
 	</head>
-	<body class="bg-[#689491] p-10">
+<body class="bg-[url('./4039.jpg')] bg-cover bg-center min-h-screen p-10">
 
-		
+
 		<div class="flex items-center justify-center gap-12">
 
 
 			
 			<div class="text-center">
-				<h1 class="text-red-500 text-9xl font-semibold italic underline pb-8">About ME</h1>
-				<p>Hello I am a 15 year old boy who just likes to code</p>
-                <h2 class="text-red-500 text-3xl font-semibold pt-8">My interests</h2>
+				<h1 class="fade-in text-red-500 text-9xl font-semibold italic underline pb-8">About ME</h1>
+
+                <h2 class="fade-in-opposite text-red-500 text-3xl font-semibold pt-8">My interests</h2>
+				<div class="text-red-500 font-semibold h-1 w-24 bg-red-500 mx-auto my-3 pb-1"></div>
+				<p class="fade-in pt-4">- Coding</p>
+				<p>- Gaming</p>
+				<p>- Streaming Anime and shows</p>
 			</div>
 
 
